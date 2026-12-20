@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "E-Reader_Parts") (type "KiCad") (uri "${KIPRJMOD}/Libraries/E-Reader_Parts.pretty") (options "") (descr "Custom parts for E-Reader"))
+)
